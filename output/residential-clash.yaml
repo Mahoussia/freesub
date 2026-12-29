@@ -43,20 +43,6 @@ proxies:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
     headers:
       Host: ''
-- name: 🇺🇸 美国 (United States) 04 (家宽) - xiaohe
-  type: vless
-  server: 104.21.32.1
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-1d56c2b45717
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 9uzko2ejud3s.spz4h1ecuyhs.workers.dev
-  network: ws
-  ws-opts:
-    path: /stream/PANEL_ZEUS/1d56c2b45717
-    headers:
-      Host: 9uzko2ejud3s.spz4h1ecuyhs.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,7 +51,6 @@ proxy-groups:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   - 🇯🇵 日本 (Japan) 03 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 04 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -74,6 +59,5 @@ proxy-groups:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaohe
   - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaohe
   - 🇯🇵 日本 (Japan) 03 (家宽) - xiaohe
-  - 🇺🇸 美国 (United States) 04 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
